@@ -1,0 +1,80 @@
+[
+    {
+        "id":1,
+        "name":"Mens shirt ",
+        "price":"₹468.00",
+        "image":"https://m.media-amazon.com/images/I/A1ZuYBNHkiL._SX679_.jpg",
+        "link":"https://amzn.to/4fuH2io"
+
+    },
+    {
+        "id":2,
+        "name":"Long kurti for womens ",
+        "price":"₹799.00",
+        "image":"https://m.media-amazon.com/images/I/81kmWuQU0iL._SX679_.jpg",
+        "link":"https://amzn.to/3Rm6kFw"
+    },
+    {
+        "id":3,
+        "name":"Floral watch for women",
+        "price":"₹2,299.00",
+        "image":"https://m.media-amazon.com/images/I/71QHLkWly8L._SX679_.jpg",
+        "link":"https://amzn.to/3PkigqJ"
+    },
+    {
+        "id":4,
+        "name":"Converse shoes for unisex",
+        "price":"₹4,799.00",
+        "image":"https://m.media-amazon.com/images/I/71cCtOCoZDL._SY695_.jpg",
+        "link":"https://amzn.to/3PGOSea"
+    },
+    {
+        "id":5,
+        "name":"Lipgloss for women",
+        "price":"₹849.00",
+        "image":"https://m.media-amazon.com/images/I/513rA3on1bL._SL1080_.jpg",
+        "link":"https://amzn.to/4vn2YAX"
+    },
+    {
+        "id":6,
+        "name":"Baseball cap ",
+        "price":"₹854.00",
+        "image":"https://m.media-amazon.com/images/I/61ycckhWvgL._SX569_.jpg",
+        "link":"https://amzn.to/42Nr5MM"
+    },
+    {
+        "id":7,
+        "name":"samsung galaxy s26 ultra 5G",
+        "price":"₹1,30,999.00",
+        "image":"https://m.media-amazon.com/images/I/71RLLn9RZxL._SL1500_.jpg",
+        "link":"https://amzn.to/4v1sY4m"
+    },
+    {
+        "id":8,
+        "name":"Harrypotter book set",
+        "price":"₹8,356.00",
+        "image":"https://m.media-amazon.com/images/I/81p-Y1-fDaL._SL1500_.jpg",
+        "link":"https://amzn.to/4a3Pul4"
+    },
+    {
+        "id":9,
+        "name":"teddy bear",
+        "price":"₹2,299.00",
+        "image":"https://m.media-amazon.com/images/I/610Hh3N+sRS._SL1280_.jpg",
+        "link":"https://amzn.to/4dBc9q5"
+    },
+    {
+        "id":10,
+        "name":"Acoustic guitar",
+        "price":"₹5,499.00",
+        "image":"https://m.media-amazon.com/images/I/61T7v+kkh1L._SL1000_.jpg",
+        "link":"https://amzn.to/4wK0Ap5"
+    },
+    {
+        "id":11,
+        "name":"Fujifilm Instax Mini 12 Gift Box with 10 Shots- Purple",
+        "price":"₹7,999.00",
+        "image":"https://m.media-amazon.com/images/I/616XT1cN-XL._SL1200_.jpg",
+        "link":"https://amzn.to/4wF97tu"
+    }
+]
